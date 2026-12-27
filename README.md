@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Android Compose Template
 
 Минимальный шаблон: Kotlin + Jetpack Compose (Material 3) + Room + Navigation Compose + DataStore + Gson + FileProvider.
@@ -32,3 +33,6 @@
 ### 3. Что добавлено / не добавлено
 ✅ Инфраструктура: Room (KSP), DataStore, Navigation, Gson, FileProvider, Compose, Material3
 ❌ Не добавлено (намеренно): ViewModel, Repository, UseCase, Entity, сеть (Retrofit/OkHttp), DI (Hilt/Koin), разрешения (закомментированы в манифесте)
+=======
+# android-compose-template
+>>>>>>> de0963eac491696344261c2ad1b072db8eea25bf
