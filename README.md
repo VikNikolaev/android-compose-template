@@ -7,7 +7,7 @@
 - AGP 8.7.3 · Gradle 8.9 · Kotlin 2.0.21 · KSP 2.0.21-1.0.28
 - Compose BOM 2024.12.01 · Material3 · Navigation Compose 2.8.5
 - Room 2.6.1 · DataStore Preferences 1.1.1 · Gson 2.11.0
-- minSdk 24 · targetSdk 35 · compileSdk 35
+- minSdk 26 · targetSdk 35 · compileSdk 35
 
 ## Использование
 
