@@ -1,17 +1,28 @@
-*.iml
+# Gradle / Kotlin
 .gradle/
-/local.properties
-/.idea/
+.kotlin/
+build/
+
+# IDE
+.idea/
+*.iml
+
+# Local config (не должен попадать в VCS)
+local.properties
+
+# OS
 .DS_Store
-/build/
-/captures
+
+# Native
 .externalNativeBuild
 .cxx
+
+# Artifacts / secrets
 *.apk
 *.aab
 *.keystore
 *.jks
+
+# Captures / releases
+/captures
 /app/release/
-.kotlin/
-*.iml
-# Local
